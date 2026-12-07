@@ -490,6 +490,12 @@
       .students-label:first-child {
         margin-top: 0;
       }
+      .students-sublabel {
+        font-size: 0.8rem;
+        font-weight: 600;
+        color: var(--ink-soft);
+        margin: 0.5rem 0 0.75rem;
+      }
       .students-grid {
         display: grid;
         grid-template-columns: repeat(auto-fill, minmax(130px, 1fr));
@@ -1019,7 +1025,15 @@
             : "";
         return `
     <p class="students-label">Current Students</p>
-    <div class="students-grid">${data.current.map((s) => card(s, false, false)).join("")}</div>
+    ${[["PhD", "PhD"], ["MS", "MS"], ["Undergraduate", "Undergraduate"]]
+      .map(([deg, label]) => {
+        const group = data.current.filter((s) => s.degree === deg);
+        return group.length
+          ? `<p class="students-sublabel">${label}</p>
+    <div class="students-grid">${group.map((s) => card(s, false, false)).join("")}</div>`
+          : "";
+      })
+      .join("")}
     ${collabHtml}
     <p class="students-label">Alumni</p>
     <div class="students-grid">${data.alumni.map((s) => card(s, true, false)).join("")}</div>`;

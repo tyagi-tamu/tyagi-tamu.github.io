@@ -41,6 +41,34 @@
       "current_position": "",
       "role": "",
       "photo": "assets/img/minhlu.png"
+    },
+    {
+      "name": "Stephen Abkin",
+      "degree": "Undergraduate",
+      "current_position": "",
+      "role": "",
+      "photo": "assets/img/default_profile.png"
+    },
+    {
+      "name": "Aldric Yang",
+      "degree": "Undergraduate",
+      "current_position": "",
+      "role": "",
+      "photo": "assets/img/default_profile.png"
+    },
+    {
+      "name": "Alex Flesher",
+      "degree": "Undergraduate",
+      "current_position": "",
+      "role": "",
+      "photo": "assets/img/default_profile.png"
+    },
+    {
+      "name": "Nitheesh Kodarapu",
+      "degree": "Undergraduate",
+      "current_position": "",
+      "role": "",
+      "photo": "assets/img/default_profile.png"
     }
   ],
   "alumni": [
@@ -63,6 +91,12 @@
     {
       "name": "Sirisha Kota",
       "role": "Research Volunteer - Himalayan Research Foundation USA",
+      "current_position": "",
+      "photo": "assets/img/default_profile.png"
+    },
+    {
+      "name": "Jeremy Spotts",
+      "role": "Independent Researcher",
       "current_position": "",
       "photo": "assets/img/default_profile.png"
     }
