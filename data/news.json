@@ -1,5 +1,23 @@
 [
   {
+    "date": "November 2026",
+    "title": "Veritas posts three new hardware verification papers",
+    "description": "New preprints from Veritas: BugGen 2.0 by Minh Luu, Verify the Verifier by Ana E. Sanchez Villalobos, and Formal-Verification-Guided Bayesian Optimization for last-mile coverage closure by Chengjia Liu.",
+    "link": "https://arxiv.org/abs/2611.23091"
+  },
+  {
+    "date": "November 2026",
+    "title": "New research on energy measurement for AI agents and edge AI hardware",
+    "description": "Three new preprints on energy measurement: GPU memory traffic on the NVIDIA GB10, how repeating work can lower Energy per Successful Goal in LLM agents, and the energy cost of quantized language-model agents.",
+    "link": "https://arxiv.org/abs/2611.29915"
+  },
+  {
+    "date": "2026",
+    "title": "Veritas publishes at DATE 2026",
+    "description": "A paper on a machine learning-driven early performance prediction framework for accelerated microarchitecture simulation appears at the 2026 Design, Automation & Test in Europe Conference (DATE).",
+    "link": "https://past.date-conference.com/proceedings-archive/2026/DATA/95.pdf"
+  },
+  {
     "date": "July 2026",
     "title": "Veritas publishes a paper in prestigious MLCAD Conference",
     "description": "Congratulations to Fenghua Wu for publishing his research at the 8th ACM/IEEE International Symposium on Machine Learning for CAD.",
@@ -34,5 +52,4 @@
     "description": "Veritas signed a $1.28M contract with Natcast under the auspices of the US Department of Commerce. The funding supports WAVE-CHIP (Workforce Advancement in Verification and Evaluation of Chips), a program designed to tackle the critical shortage of skilled verification engineers in the semiconductor industry by expanding education and workforce development opportunities.",
     "link": "https://veritas.cse.tamu.edu/veritas-wins-the-prestigious-nstc-natcast-workforce-development-grant-of-1-28m-usd-to-bring-hardware-verification-to-academic-institutions-and-industry/"
   }
-  
 ]
