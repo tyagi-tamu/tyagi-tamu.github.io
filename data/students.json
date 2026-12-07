@@ -1,6 +1,13 @@
 {
   "current": [
     {
+      "name": "Deepak Panigrahy",
+      "degree": "PhD",
+      "current_position": "",
+      "role": "",
+      "photo": "assets/img/default_profile.png"
+    },
+    {
       "name": "Fenghua Wu",
       "degree": "PhD",
       "current_position": "",
@@ -54,8 +61,8 @@
   ],
   "collaborators": [
     {
-      "name": "Deepak Panigrahy",
-      "role": "Independent Researcher",
+      "name": "Sirisha Kota",
+      "role": "Research Volunteer - Himalayan Research Foundation USA",
       "current_position": "",
       "photo": "assets/img/default_profile.png"
     }

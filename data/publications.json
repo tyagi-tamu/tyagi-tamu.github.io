@@ -1,6 +1,62 @@
 [
   {
     "year": 2026,
+    "title": "Measuring GPU Memory Traffic on the NVIDIA GB10 Without C2C Telemetry",
+    "authors": "Deepak Panigrahy, Sirisha Kota, Aakash Tyagi, David Kebo, Rabi Mahapatra",
+    "venue": "arXiv preprint arXiv:2611.29915",
+    "month": "2026",
+    "link": "https://arxiv.org/abs/2611.29915"
+  },
+  {
+    "year": 2026,
+    "title": "Verify the Verifier: Specification-Grounded LLM Cross-Checking for Bugs That Escape UVM Scoreboards",
+    "authors": "Ana E. Sanchez Villalobos, Michael D. Quinn, Aakash Tyagi, Minh D. Luu, David Kebo Houngninou",
+    "venue": "arXiv preprint arXiv:2611.26588",
+    "month": "2026",
+    "link": "https://arxiv.org/abs/2611.26588"
+  },
+  {
+    "year": 2026,
+    "title": "BugGen 2.0: Rethinking the Roles of LLMs for Scalable RTL Bug Synthesis",
+    "authors": "Minh Luu, Michael Quinn, Aakash Tyagi, David Houngninou, Jiang Hu",
+    "venue": "arXiv preprint arXiv:2611.23091",
+    "month": "2026",
+    "link": "https://arxiv.org/abs/2611.23091"
+  },
+  {
+    "year": 2026,
+    "title": "Repeating Work Can Lower Energy per Successful Goal in LLM Agents",
+    "authors": "Deepak Panigrahy, Stephen Abkin, Aakash Tyagi, David Kebo Houngninou, Rabi Mahapatra",
+    "venue": "arXiv preprint arXiv:2611.10315",
+    "month": "2026",
+    "link": "https://arxiv.org/abs/2611.10315"
+  },
+  {
+    "year": 2026,
+    "title": "Measuring the Energy Cost of Completing Tasks with Quantized Language-Model Agents",
+    "authors": "Stephen Abkin, Aldric Yang, Alex Flesher, Nitheesh Kodarapu, Deepak Panigrahy, Aakash Tyagi, David Kebo Houngninou",
+    "venue": "arXiv preprint arXiv:2610.32417",
+    "month": "2026",
+    "link": "https://arxiv.org/abs/2610.32417"
+  },
+  {
+    "year": 2026,
+    "title": "Formal-Verification-Guided Bayesian Optimization for Non-Intrusive Last-Mile Coverage Closure",
+    "authors": "Chengjia Liu, Priyadarsi Mishra, David Kebo Houngninou, Michael Quinn, Aakash Tyagi, Jiang Hu",
+    "venue": "arXiv preprint arXiv:2610.17449",
+    "month": "2026",
+    "link": "https://arxiv.org/abs/2610.17449"
+  },
+  {
+    "year": 2026,
+    "title": "Machine Learning-Driven Early Performance Prediction Framework for Accelerated Microarchitecture Simulation",
+    "authors": "Aiden Stickney, Osvaldo Castro, Aaron Chan, Paul V. Gratz, Jiang Hu, Aakash Tyagi, Jered Dominguez-Trujillo, Galen Shipman, Kevin Sheridan",
+    "venue": "2026 Design, Automation & Test in Europe Conference (DATE), 1-7",
+    "month": "2026",
+    "link": "https://past.date-conference.com/proceedings-archive/2026/DATA/95.pdf"
+  },
+  {
+    "year": 2026,
     "title": "Spec2Assertion: Automatic Pre-RTL Assertion Generation by LLMs with Progressive Regularization",
     "authors": "Fenghua Wu, Runzhi Wang, Evan Pan, Aakash Tyagi, Michael Quinn, David Kebo, Jeyavijayan Rajendran, Jiang Hu",
     "venue": "2026 ACM/IEEE 8th Symposium on Machine Learning for CAD (MLCAD)",
