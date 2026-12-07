@@ -1018,9 +1018,9 @@
        <div class="students-grid">${data.collaborators.map((s) => card(s, false, true)).join("")}</div>`
             : "";
         return `
-    ${collabHtml}
     <p class="students-label">Current Students</p>
     <div class="students-grid">${data.current.map((s) => card(s, false, false)).join("")}</div>
+    ${collabHtml}
     <p class="students-label">Alumni</p>
     <div class="students-grid">${data.alumni.map((s) => card(s, true, false)).join("")}</div>`;
       }
