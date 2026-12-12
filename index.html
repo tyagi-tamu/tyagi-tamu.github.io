@@ -939,7 +939,7 @@
       <li class="news-item">
         <span class="news-date">${n.date}</span>
         <div>
-          <p class="news-title"><a href="${n.link}" target="_blank">${n.title}</a></p>
+          <p class="news-title">${n.link ? `<a href="${n.link}" target="_blank">${n.title}</a>` : n.title}</p>
           <p class="news-desc">${n.description}</p>
         </div>
       </li>`,
@@ -969,6 +969,7 @@
             <p class="pub-title"><a href="${p.link}" target="_blank">${p.title}</a></p>
             <p class="pub-authors">${p.authors}</p>
             <p class="pub-venue"><em>${p.venue}</em> <span>· ${p.month}</span></p>
+            ${p.status ? `<p class="pub-status" style="color:#c0392b;font-size:.88rem;margin-top:.3rem;">${p.status}</p>` : ""}
           </li>`,
           )
           .join("")}

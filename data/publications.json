@@ -13,7 +13,8 @@
     "authors": "Ana E. Sanchez Villalobos, Michael D. Quinn, Aakash Tyagi, Minh D. Luu, David Kebo Houngninou",
     "venue": "arXiv preprint arXiv:2611.26588",
     "month": "2026",
-    "link": "https://arxiv.org/abs/2611.26588"
+    "link": "https://arxiv.org/abs/2611.26588",
+    "status": "Undergoing Review for Publication at Design Automation Conference, 2027"
   },
   {
     "year": 2026,
@@ -21,7 +22,8 @@
     "authors": "Minh Luu, Michael Quinn, Aakash Tyagi, David Houngninou, Jiang Hu",
     "venue": "arXiv preprint arXiv:2611.23091",
     "month": "2026",
-    "link": "https://arxiv.org/abs/2611.23091"
+    "link": "https://arxiv.org/abs/2611.23091",
+    "status": "Undergoing Review for Publication at International Validation and Test (VTS) Conference, 2027"
   },
   {
     "year": 2026,
@@ -29,7 +31,8 @@
     "authors": "Deepak Panigrahy, Stephen Abkin, Aakash Tyagi, David Kebo Houngninou, Rabi Mahapatra",
     "venue": "arXiv preprint arXiv:2611.10315",
     "month": "2026",
-    "link": "https://arxiv.org/abs/2611.10315"
+    "link": "https://arxiv.org/abs/2611.10315",
+    "status": "Undergoing Review for Publication at ICPE 2027 Conference"
   },
   {
     "year": 2026,
@@ -37,7 +40,8 @@
     "authors": "Stephen Abkin, Aldric Yang, Alex Flesher, Nitheesh Kodarapu, Deepak Panigrahy, Aakash Tyagi, David Kebo Houngninou",
     "venue": "arXiv preprint arXiv:2610.32417",
     "month": "2026",
-    "link": "https://arxiv.org/abs/2610.32417"
+    "link": "https://arxiv.org/abs/2610.32417",
+    "status": "Undergoing Review for Publication at SIGMETRICS 2027 Conference"
   },
   {
     "year": 2026,
@@ -45,7 +49,8 @@
     "authors": "Chengjia Liu, Priyadarsi Mishra, David Kebo Houngninou, Michael Quinn, Aakash Tyagi, Jiang Hu",
     "venue": "arXiv preprint arXiv:2610.17449",
     "month": "2026",
-    "link": "https://arxiv.org/abs/2610.17449"
+    "link": "https://arxiv.org/abs/2610.17449",
+    "status": "Also to appear at the upcoming edition of the ACM Transactions on Design Automation of Electronic Systems, 2027"
   },
   {
     "year": 2026,
