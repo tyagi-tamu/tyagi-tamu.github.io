@@ -740,7 +740,7 @@
           flex-direction: column;
           padding: 0.5rem 0 1rem;
           z-index: 150;
-          box-shadow: 0 8px 24px rgba(80,0,0,0.12);
+          box-shadow: 0 8px 24px rgba(80, 0, 0, 0.12);
         }
         .nav-links.open {
           display: flex;
@@ -969,7 +969,7 @@
             <p class="pub-title"><a href="${p.link}" target="_blank">${p.title}</a></p>
             <p class="pub-authors">${p.authors}</p>
             <p class="pub-venue"><em>${p.venue}</em> <span>· ${p.month}</span></p>
-            ${p.status ? `<p class="pub-status" style="color:#c0392b;font-size:.88rem;margin-top:.3rem;">${p.status}</p>` : ""}
+            ${p.status ? `<p class="pub-status" style="color:var(--ink-mid);font-style:italic;font-size:.88rem;margin-top:.3rem;">${p.status}</p>` : ""}
           </li>`,
           )
           .join("")}
@@ -1026,7 +1026,11 @@
             : "";
         return `
     <p class="students-label">Current Students</p>
-    ${[["PhD", "PhD"], ["MS", "MS"], ["Undergraduate", "Undergraduate"]]
+    ${[
+      ["PhD", "PhD"],
+      ["MS", "MS"],
+      ["Undergraduate", "Undergraduate"],
+    ]
       .map(([deg, label]) => {
         const group = data.current.filter((s) => s.degree === deg);
         return group.length
